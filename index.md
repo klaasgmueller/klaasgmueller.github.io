@@ -8,7 +8,7 @@ I am a refugee law scholar and a PhD candidate at the [Chair of Law and Migratio
 
 My work combines refugee law and philosophy. My philosophical interests include the philosophy of migration, systems theory, German Idealism, critical theory and legal theory. In law, I focus on international, European Union and German constitutional law as they relate to refugees.
 
-### The Law of Recognition – A Theory of Asylum Procedure
+### The Law of Recognition: A Theory of Asylum Procedure
 
 In my dissertation, I explore what a theory of asylum procedure guided by the concept of recognition might look like. How does procedural law enable or obstruct the legal possibility of recognition? And what can the Hegelian notion of recognition as a common principle of intersubjectivity and institutions teach us in this regard? These questions are particularly pressing in light of the reform of the Common European Asylum System (CEAS), to which I apply my findings.
 
