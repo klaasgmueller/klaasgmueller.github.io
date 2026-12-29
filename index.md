@@ -28,6 +28,8 @@ In my dissertation, I explore what a theory of asylum procedure guided by the co
 
 ### Work and Engagements
 
-Before starting my dissertation, I worked on the [Thuringia Project](https://verfassungsblog.de/thuringen-projekt/) at [Verfassungsblog](https://verfassungsblog.de/), where I also worked as an editor. I currently work on Gegenrechtsschutz at FragDenStaat.
+Before starting my dissertation, I worked on the [Thuringia Project](https://verfassungsblog.de/thuringen-projekt/) at [Verfassungsblog](https://verfassungsblog.de/), where I also worked as an editor. 
+
+I currently work with [Frag-Den-Staat](https://fragdenstaat.de/) and [Gesellschaft für Freiheitsrechte](https://freiheitsrechte.org/) on [Gegenrechtsschutz](https://gegenrechtsschutz.de/), a hub for legal assistance in cases of legal abuse.
 
 I am part of the [Sea-Eye](https://sea-eye.org/) legal team.
