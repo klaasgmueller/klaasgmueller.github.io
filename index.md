@@ -6,7 +6,7 @@ layout: default
 
 I am a refugee law scholar and a PhD candidate at the [Chair of Law and Migration](https://www.hu-berlin.de/juristische-fakultaet/lehrstuehle-professuren/lehrstuehle/recht-migration/team) at Humboldt University of Berlin. My dissertation is supervised by [Pauline Endres de Oliveira](https://www.hu-berlin.de/personen/prof-dr-pauline-endres-de-oliveira), with [Susanne Baer](https://www.hu-berlin.de/personen/prof-dr-susanne-baer-llm) as second examiner. Since 2025, I have held a scholarship from the [Heinrich Böll Foundation](https://www.boell.de/en). In 2026, I was a fellow at the [Vienna Centre for Migration and Law](https://staatsrecht.univie.ac.at/en/forschung/vcml-vienna-centre-for-migration-law) (VCML). In 2027, I will be a visiting fellow at the [Refugee Studies Centre](https://www.rsc.ox.ac.uk/) (RSC), University of Oxford.
 
-My work combines refugee law and philosophy. My philosophical interests include the philosophy of migration, systems theory, German Idealism, critical theory and legal theory. In law, I focus on international, European Union and German constitutional law as they relate to refugees.
+My work combines refugee law and philosophy. My philosophical interests include the ethics of migration, systems theory, German Idealism, Critical Theory, and legal theory more generally. In law, I focus on international, European Union and German constitutional law as they relate to refugees.
 
 ### The Law of Recognition: A Theory of Asylum Procedure
 
