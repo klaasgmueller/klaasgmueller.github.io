@@ -4,6 +4,7 @@
 @import "{{ site.theme }}";
 
 header img {
-  width: 180px;
-  border-radius: 50%;
+  width: 100%;
+  transform: scale(1.2);
+  clip-path: inset(8.33%);
 }
