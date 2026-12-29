@@ -5,6 +5,11 @@
 
 header img {
   width: 100%;
-  transform: scale(1.2);
-  clip-path: inset(8.33%);
+  height: auto;
+}
+
+@media screen and (min-width: 961px) {
+  .wrapper { width: 960px; }
+  header, footer { width: 340px; }
+  section { width: 560px; }
 }
