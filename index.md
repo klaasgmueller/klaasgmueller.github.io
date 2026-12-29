@@ -14,7 +14,7 @@ In my dissertation, I explore what a theory of asylum procedure guided by the co
 
 ### Peer-Reviewed Publications
 
-- **2026:** „Externalisierung als Juridismus: Rechtsformkritik und emotionale Verarmung im Asylrecht“, Zeitschrift für Rechtsphilosophie (RphZ), Special Issue: Legal Form Critique in the 21st Century, Part II
+- **2026:** „Externalisierung als Juridismus: Rechtsformkritik und emotionale Verarmung im Asylrecht“, Zeitschrift für Rechtsphilosophie (RphZ), [Special Issue: Legal Form Critique in the 21st Century, Part II](https://www.inlibra.com/de/document/view/detail/uuid/049d57b5-9658-3140-8666-4829e96742c8)
 
 ### Varia
 
