@@ -23,7 +23,7 @@ In my dissertation, I explore what a theory of asylum procedure guided by the co
 - **2024:** [„Kommunale Spiel(räum)e gegen die Menschenwürde“](https://verfassungsblog.de/kommunale-spielraume-gegen-die-menschenwurde/), Verfassungsblog
 - **2024:** [„Wen es trifft: der Volksbegriff der AfD und Szenarien der Diskriminierung“](https://verfassungsblog.de/wen-es-trifft/), with Vanessa Wintermantel, Verfassungsblog
 - **2024:** [„Gegenrechtsschutz“](https://verfassungsblog.de/gegenrechtsschutz/), with Jannik Jaschinski, Verfassungsblog
-- **2024:** [„Die Voraussetzungen fördern“ oder „How Democracies Survive“](https://verfassungsblog.de/die-voraussetzungen-fordern-oder-how-democracies-survive/), with Dr. Vivian Kube, Verfassungsblog
+- **2024:** [„Die Voraussetzungen fördern“ oder „How Democracies Survive“](https://verfassungsblog.de/die-voraussetzungen-fordern-oder-how-democracies-survive/), with Vivian Kube, Verfassungsblog
 - **2023:** [“A Circumvention of Refugee Rights? The Biden Administration’s New Rule on Asylum Access at the US Borders and the 1951 Refugee Convention”](https://voelkerrechtsblog.org/de/a-circumvention-of-refugee-rights/), Völkerrechtsblog
 
 ### Work and Engagements
