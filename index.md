@@ -8,13 +8,7 @@ I am a refugee law scholar and a PhD candidate at the [Chair of Law and Migratio
 
 My work combines refugee law and philosophy. My philosophical interests include the philosophy of migration, systems theory, German Idealism, critical theory and legal theory. In law, I focus on international, European Union and German constitutional law as they relate to refugees.
 
-### Work and Engagements
-
-Before starting my dissertation, I worked on the [Thuringia Project](https://verfassungsblog.de/thuringen-projekt/) at [Verfassungsblog](https://verfassungsblog.de/), where I also worked as an editor. I currently work on Gegenrechtsschutz at FragDenStaat.
-
-I am part of the [Sea-Eye](https://sea-eye.org/) legal team.
-
-### Dissertation: Law of Recognition – A Theory of Asylum Procedure
+### The Law of Recognition – A Theory of Asylum Procedure
 
 In my dissertation, I explore what a theory of asylum procedure guided by the concept of recognition might look like. How does procedural law enable or obstruct the legal possibility of recognition? And what can the Hegelian notion of recognition as a common principle of intersubjectivity and institutions teach us in this regard? These questions are particularly pressing in light of the reform of the Common European Asylum System (CEAS), to which I apply my findings.
 
@@ -25,9 +19,15 @@ In my dissertation, I explore what a theory of asylum procedure guided by the co
 ### Varia
 
 - **2026:** [“The Right of Asylum and the Return of ‘Enemy Criminal Law’”](https://criticallegalthinking.com/2026/08/11/the-right-of-asylum-and-the-return-of-enemy-criminal-law/), with Daria Bayer and Igor Shoikhedbrod, Critical Legal Thinking
-- **2026:** [„Fördertheorie- und Förderpraxis“](https://verfassungsblog.de/demokratieforderung-top-down-zivilgesellschaft/), with Jannik Jaschinski, Verfassungsblog
+- **2026:** [„Fördertheorie und Förderpraxis“](https://verfassungsblog.de/demokratieforderung-top-down-zivilgesellschaft/), with Jannik Jaschinski, Verfassungsblog
 - **2024:** [„Kommunale Spiel(räum)e gegen die Menschenwürde“](https://verfassungsblog.de/kommunale-spielraume-gegen-die-menschenwurde/), Verfassungsblog
 - **2024:** [„Wen es trifft: der Volksbegriff der AfD und Szenarien der Diskriminierung“](https://verfassungsblog.de/wen-es-trifft/), with Vanessa Wintermantel, Verfassungsblog
 - **2024:** [„Gegenrechtsschutz“](https://verfassungsblog.de/gegenrechtsschutz/), with Jannik Jaschinski, Verfassungsblog
 - **2024:** [„Die Voraussetzungen fördern“ oder „How Democracies Survive“](https://verfassungsblog.de/die-voraussetzungen-fordern-oder-how-democracies-survive/), with Dr. Vivian Kube, Verfassungsblog
 - **2023:** [“A Circumvention of Refugee Rights? The Biden Administration’s New Rule on Asylum Access at the US Borders and the 1951 Refugee Convention”](https://voelkerrechtsblog.org/de/a-circumvention-of-refugee-rights/), Völkerrechtsblog
+
+### Work and Engagements
+
+Before starting my dissertation, I worked on the [Thuringia Project](https://verfassungsblog.de/thuringen-projekt/) at [Verfassungsblog](https://verfassungsblog.de/), where I also worked as an editor. I currently work on Gegenrechtsschutz at FragDenStaat.
+
+I am part of the [Sea-Eye](https://sea-eye.org/) legal team.
