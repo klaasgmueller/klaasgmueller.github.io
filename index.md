@@ -32,7 +32,6 @@ I currently work with [Frag-Den-Staat](https://fragdenstaat.de/) and [Gesellscha
 
 I am part of the [Sea-Eye](https://sea-eye.org/) legal team.
 
-  <p style="margin-bottom:4cm;"></p>
-  <p><small> This website uses the <a href="https://github.com/orderedlist/minimal">minimal theme</a> and is inspired by Franziska Veit's <a href="https://franziskaveit.github.io/">website</a>.</small></p>
-  </body>
-</html>
+<p style="margin-bottom:4cm;"></p>
+
+<p><small>This website uses the <a href="https://github.com/orderedlist/minimal">minimal theme</a> and is inspired by Franziska Veit’s <a href="https://franziskaveit.github.io/">website</a>.</small></p>
