@@ -31,3 +31,8 @@ Before starting my dissertation, I worked on the [Thuringia Project](https://ver
 I currently work with [Frag-Den-Staat](https://fragdenstaat.de/) and [Gesellschaft für Freiheitsrechte](https://freiheitsrechte.org/) on [Gegenrechtsschutz](https://gegenrechtsschutz.de/), a hub for legal assistance in cases of legal abuse.
 
 I am part of the [Sea-Eye](https://sea-eye.org/) legal team.
+
+  <p style="margin-bottom:4cm;"></p>
+  <p><small> This website uses the <a href="https://github.com/orderedlist/minimal">minimal theme</a> and is inspired by Franziska Veit's <a href="https://franziskaveit.github.io/">website</a>.</small></p>
+  </body>
+</html>
